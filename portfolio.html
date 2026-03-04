@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .project-card { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); overflow: hidden; transition: border-color var(--transition), transform var(--transition); cursor: pointer; }
+    .project-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .project-thumb {
+      height: 200px;
+      background: var(--bg3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .project-thumb::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(0,229,192,0.08) 0%, transparent 60%);
+    }
+    .project-tag {
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .project-info { padding: 24px; }
+    .project-info h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; margin-bottom: 8px; }
+    .project-info p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.6; }
+    .project-badge {
+      display: inline-block;
+      background: var(--bg3);
+      border: 1px solid var(--card-border);
+      border-radius: 100px;
+      font-size: 0.72rem;
+      color: var(--accent);
+      padding: 3px 10px;
+      margin-bottom: 12px;
+      letter-spacing: 0.03em;
+    }
+    /* filter tabs */
+    .filter-bar { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+    .filter-btn {
+      padding: 7px 16px;
+      border-radius: 100px;
+      border: 1px solid var(--card-border);
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active { background: var(--accent); color: #0a0a0a; border-color: var(--accent); }
+    @media(max-width:800px){ .portfolio-grid { grid-template-columns: 1fr 1fr; } }
+    @media(max-width:500px){ .portfolio-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="section" style="padding-bottom:40px;">
+      <h1 class="section-title fade-up fade-up-1">Portfolio</h1>
+      <p class="section-subtitle fade-up fade-up-2">A selection of our recent work across various industries and platforms.</p>
+
+      <div class="filter-bar fade-up fade-up-2">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('Mobile App', this)">Mobile App</button>
+        <button class="filter-btn" onclick="filterProjects('Website', this)">Website</button>
+        <button class="filter-btn" onclick="filterProjects('Web App', this)">Web App</button>
+        <button class="filter-btn" onclick="filterProjects('E-commerce', this)">E-commerce</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="project-card fade-up fade-up-2" data-type="Mobile App">
+          <div class="project-thumb"><span class="project-tag">Mobile App</span></div>
+          <div class="project-info">
+            <div class="project-badge">Mobile App</div>
+            <h3>EcoTrack App</h3>
+            <p>A sustainability tracking platform for eco-conscious consumers.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-3" data-type="Website">
+          <div class="project-thumb"><span class="project-tag">Website</span></div>
+          <div class="project-info">
+            <div class="project-badge">Website</div>
+            <h3>Luxe Interiors</h3>
+            <p>Premium interior design firm's online showcase.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-4" data-type="Web App">
+          <div class="project-thumb"><span class="project-tag">Web App</span></div>
+          <div class="project-info">
+            <div class="project-badge">Web App</div>
+            <h3>FinFlow Dashboard</h3>
+            <p>Real-time financial analytics dashboard for startups.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-2" data-type="E-commerce">
+          <div class="project-thumb"><span class="project-tag">E-commerce</span></div>
+          <div class="project-info">
+            <div class="project-badge">E-commerce</div>
+            <h3>Bloom Botanicals</h3>
+            <p>A nature-inspired online store for artisan plant products.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-3" data-type="Website">
+          <div class="project-thumb"><span class="project-tag">Website</span></div>
+          <div class="project-info">
+            <div class="project-badge">Website</div>
+            <h3>Nomad Travel</h3>
+            <p>Immersive travel inspiration site with custom itinerary tools.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-4" data-type="Mobile App">
+          <div class="project-thumb"><span class="project-tag">Mobile App</span></div>
+          <div class="project-info">
+            <div class="project-badge">Mobile App</div>
+            <h3>SoundWave</h3>
+            <p>Music discovery app for indie artists and audiophiles.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-2" data-type="Web App">
+          <div class="project-thumb"><span class="project-tag">Web App</span></div>
+          <div class="project-info">
+            <div class="project-badge">Web App</div>
+            <h3>MedTrack Pro</h3>
+            <p>Medication management platform for healthcare providers.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-3" data-type="E-commerce">
+          <div class="project-thumb"><span class="project-tag">E-commerce</span></div>
+          <div class="project-info">
+            <div class="project-badge">E-commerce</div>
+            <h3>KITH Studios</h3>
+            <p>High-end fashion e-commerce with AR try-on features.</p>
+          </div>
+        </div>
+        <div class="project-card fade-up fade-up-4" data-type="Website">
+          <div class="project-thumb"><span class="project-tag">Website</span></div>
+          <div class="project-info">
+            <div class="project-badge">Website</div>
+            <h3>Horizon Agency</h3>
+            <p>Bold portfolio website for a creative marketing agency.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street, San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+  <script>
+    function filterProjects(type, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.project-card').forEach(card => {
+        card.style.display = (type === 'all' || card.dataset.type === type) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

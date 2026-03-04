@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .contact-form { display: flex; flex-direction: column; gap: 16px; }
+    .form-field { display: flex; flex-direction: column; gap: 6px; }
+    .form-field label { font-size: 0.85rem; color: var(--text-muted); }
+    .form-field input,
+    .form-field textarea,
+    .form-field select {
+      background: var(--bg3);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      padding: 12px 16px;
+      outline: none;
+      transition: border-color var(--transition);
+      width: 100%;
+    }
+    .form-field input:focus,
+    .form-field textarea:focus,
+    .form-field select:focus { border-color: var(--accent); }
+    .form-field textarea { resize: vertical; min-height: 140px; }
+    .form-field select option { background: var(--bg2); }
+    .contact-info { display: flex; flex-direction: column; gap: 28px; padding-top: 8px; }
+    .info-item { display: flex; gap: 16px; align-items: flex-start; }
+    .info-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      background: var(--bg3);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+    .info-text strong { display: block; font-size: 0.88rem; margin-bottom: 4px; }
+    .info-text a { color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+    .info-text a:hover { text-decoration: underline; }
+    .info-text p { color: var(--text-muted); font-size: 0.88rem; }
+    .success-msg {
+      display: none;
+      background: rgba(0,229,192,0.1);
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      padding: 16px 20px;
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+    @media(max-width:750px){ .contact-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="section">
+      <h1 class="section-title fade-up fade-up-1">Contact</h1>
+      <p class="section-subtitle fade-up fade-up-2" style="margin-bottom:48px;">We'd love to hear from you. Reach out and let's start a conversation.</p>
+
+      <div class="contact-grid">
+        <div class="fade-up fade-up-2">
+          <div id="successMsg" class="success-msg">✓ Message sent! We'll get back to you within 24 hours.</div>
+          <div class="contact-form" id="contactForm">
+            <div class="form-field">
+              <label>Your name</label>
+              <input type="text" id="nameField" placeholder="Jane Smith" />
+            </div>
+            <div class="form-field">
+              <label>Your email</label>
+              <input type="email" id="emailField" placeholder="jane@company.com" />
+            </div>
+            <div class="form-field">
+              <label>Service you're interested in</label>
+              <select id="serviceField">
+                <option value="">Select a service...</option>
+                <option>UI/UX Design</option>
+                <option>Web Development</option>
+                <option>Analytics</option>
+                <option>Digital Marketing</option>
+                <option>SEO</option>
+                <option>Security</option>
+                <option>Full Project</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Your message</label>
+              <textarea id="messageField" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button class="btn btn-primary" style="width:fit-content;" onclick="sendMessage()">Send Message &rarr;</button>
+          </div>
+        </div>
+
+        <div class="contact-info fade-up fade-up-3">
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">
+              <strong>Email</strong>
+              <a href="mailto:hello@artisan.studio">hello@artisan.studio</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <strong>Phone</strong>
+              <a href="tel:+15551234567">+1 (555) 123-4567</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <strong>Office</strong>
+              <p>123 Design Street<br>San Francisco, CA 94105</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div class="info-text">
+              <strong>Hours</strong>
+              <p>Mon–Fri: 9am – 6pm PST<br>Weekend: By appointment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street, San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+  <script>
+    function sendMessage() {
+      const name = document.getElementById('nameField').value.trim();
+      const email = document.getElementById('emailField').value.trim();
+      const msg = document.getElementById('messageField').value.trim();
+      if (!name || !email || !msg) {
+        alert('Please fill in your name, email, and message.');
+        return;
+      }
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('successMsg').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

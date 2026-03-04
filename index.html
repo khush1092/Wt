@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artisan Studio — We Craft Digital Experiences</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* ─── HERO ─── */
+    .hero {
+      min-height: calc(100vh - 56px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 40%, rgba(0,229,192,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg3);
+      border: 1px solid var(--card-border);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -0.04em;
+      margin-bottom: 24px;
+      max-width: 800px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 500px;
+      line-height: 1.75;
+      margin-bottom: 40px;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+    /* ─── FEATURE STRIP ─── */
+    .feature-strip {
+      padding: 0 40px 80px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .feature-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .feature-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .feature-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.65; }
+
+    /* ─── STATS BAR ─── */
+    .stats-bar {
+      background: var(--bg2);
+      border-top: 1px solid var(--card-border);
+      border-bottom: 1px solid var(--card-border);
+      padding: 48px 40px;
+    }
+    .stats-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+    .stat-label { color: var(--text-muted); font-size: 0.85rem; margin-top: 4px; }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      padding: 100px 40px;
+      max-width: 1280px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .cta-section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .cta-section p { color: var(--text-muted); margin-bottom: 36px; }
+
+    @media(max-width:600px) {
+      .stats-inner { grid-template-columns: repeat(2,1fr); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-eyebrow">Creative Digital Studio</div>
+      <h1 class="fade-up fade-up-1">We craft digital<br>experiences that<br><em>matter</em></h1>
+      <p class="hero-desc fade-up fade-up-2">Artisan Studio blends design thinking with cutting-edge technology to build products people love.</p>
+      <div class="hero-actions fade-up fade-up-3">
+        <a href="contact.html" class="btn btn-primary">Get in Touch &rarr;</a>
+        <a href="portfolio.html" class="btn btn-outline">View Work</a>
+      </div>
+    </section>
+
+    <!-- Feature Strip -->
+    <div class="feature-strip">
+      <div class="grid-3">
+        <div class="feature-card fade-up fade-up-2">
+          <h3>Strategy</h3>
+          <p>We define roadmaps that align with your business goals and create measurable outcomes.</p>
+        </div>
+        <div class="feature-card fade-up fade-up-3">
+          <h3>Design</h3>
+          <p>Beautiful interfaces that feel intuitive and delightful — built for humans, not trends.</p>
+        </div>
+        <div class="feature-card fade-up fade-up-4">
+          <h3>Development</h3>
+          <p>Clean, performant code that scales with your growth and stands the test of time.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-bar">
+      <div class="stats-inner">
+        <div><div class="stat-num">150+</div><div class="stat-label">Projects Delivered</div></div>
+        <div><div class="stat-num">50+</div><div class="stat-label">Happy Clients</div></div>
+        <div><div class="stat-num">12</div><div class="stat-label">Team Members</div></div>
+        <div><div class="stat-num">5</div><div class="stat-label">Years of Craft</div></div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-section">
+      <h2>Ready to build something<br><span class="accent">extraordinary?</span></h2>
+      <p>Let's turn your vision into a product people will love.</p>
+      <a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:14px 32px;">Start a Project &rarr;</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street<br>San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

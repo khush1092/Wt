@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+    .pricing-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .pricing-card:hover { transform: translateY(-4px); }
+    .pricing-card.featured {
+      border-color: var(--accent);
+      background: #0d1a17;
+      position: relative;
+    }
+    .popular-badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #0a0a0a;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .pricing-card h3 { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; margin-bottom: 8px; }
+    .price { font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; color: var(--accent); letter-spacing: -0.04em; margin-bottom: 8px; }
+    .pricing-card > p { color: var(--text-muted); font-size: 0.88rem; margin-bottom: 24px; line-height: 1.6; }
+    .features { list-style: none; margin-bottom: 32px; display: flex; flex-direction: column; gap: 10px; }
+    .features li {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .features li::before { content: '✓'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+    .btn-full { width: 100%; justify-content: center; margin-top: auto; }
+    .pricing-note { text-align: center; color: var(--text-dim); font-size: 0.85rem; margin-top: 40px; }
+    @media(max-width:800px){ .pricing-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html" class="active">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="section">
+      <h1 class="section-title fade-up fade-up-1">Pricing</h1>
+      <p class="section-subtitle fade-up fade-up-2">Transparent pricing for every stage of your business.</p>
+
+      <div class="pricing-grid">
+        <div class="pricing-card fade-up fade-up-2">
+          <h3>Starter</h3>
+          <div class="price">$2,500</div>
+          <p>Perfect for small projects and landing pages.</p>
+          <ul class="features">
+            <li>Up to 5 pages</li>
+            <li>Responsive design</li>
+            <li>Basic SEO</li>
+            <li>1 revision round</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline btn-full">Get Started</a>
+        </div>
+
+        <div class="pricing-card featured fade-up fade-up-3">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Professional</h3>
+          <div class="price">$7,500</div>
+          <p>For growing businesses that need a complete solution.</p>
+          <ul class="features">
+            <li>Up to 15 pages</li>
+            <li>Custom animations</li>
+            <li>Advanced SEO</li>
+            <li>CMS integration</li>
+            <li>3 revision rounds</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-full">Get Started</a>
+        </div>
+
+        <div class="pricing-card fade-up fade-up-4">
+          <h3>Enterprise</h3>
+          <div class="price" style="font-size:2rem;">Custom</div>
+          <p>Tailored solutions for large-scale projects.</p>
+          <ul class="features">
+            <li>Unlimited pages</li>
+            <li>Custom features</li>
+            <li>Dedicated team</li>
+            <li>Priority support</li>
+            <li>Ongoing maintenance</li>
+          </ul>
+          <a href="contact.html" class="btn btn-outline btn-full">Get Started</a>
+        </div>
+      </div>
+
+      <p class="pricing-note">All plans include a free consultation. Not sure which plan is right for you? <a href="contact.html" style="color:var(--accent);">Let's talk.</a></p>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street, San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

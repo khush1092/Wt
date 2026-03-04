@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .blog-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .blog-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: border-color var(--transition), transform var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .blog-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .blog-date { color: var(--text-dim); font-size: 0.82rem; }
+    .blog-card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.01em; }
+    .blog-card p { color: var(--text-muted); font-size: 0.9rem; line-height: 1.65; flex: 1; }
+    .blog-card a.read { color: var(--accent); text-decoration: none; font-size: 0.88rem; }
+    .blog-card a.read:hover { text-decoration: underline; }
+    .blog-tag {
+      display: inline-block;
+      background: rgba(0,229,192,0.1);
+      color: var(--accent);
+      border-radius: 100px;
+      font-size: 0.72rem;
+      padding: 3px 10px;
+      letter-spacing: 0.04em;
+    }
+    @media(max-width:650px){ .blog-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="section" style="padding-bottom:0;">
+      <h1 class="section-title fade-up fade-up-1">Blog</h1>
+      <p class="section-subtitle fade-up fade-up-2">Thoughts, insights, and stories from our team.</p>
+    </div>
+
+    <div class="section" style="padding-top:20px;">
+      <div class="blog-grid">
+        <div class="blog-card fade-up fade-up-2">
+          <div class="blog-date">Feb 15, 2026</div>
+          <span class="blog-tag">Design Trends</span>
+          <h3>The Future of Web Design in 2026</h3>
+          <p>Exploring emerging trends that will shape how we build for the web — from AI-assisted design to spatial computing interfaces.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+        <div class="blog-card fade-up fade-up-3">
+          <div class="blog-date">Feb 8, 2026</div>
+          <span class="blog-tag">Accessibility</span>
+          <h3>Why Accessibility Matters More Than Ever</h3>
+          <p>Building inclusive experiences isn't optional — it's essential. How we approach accessibility at Artisan Studio.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+        <div class="blog-card fade-up fade-up-2">
+          <div class="blog-date">Jan 28, 2026</div>
+          <span class="blog-tag">Process</span>
+          <h3>From Figma to Code: Our Workflow</h3>
+          <p>How we bridge the gap between design and development seamlessly, with tools and practices we've refined over 5 years.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+        <div class="blog-card fade-up fade-up-3">
+          <div class="blog-date">Jan 15, 2026</div>
+          <span class="blog-tag">Psychology</span>
+          <h3>Color Psychology in Digital Products</h3>
+          <p>How color choices influence user behavior and brand perception. The science behind our design decisions.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+        <div class="blog-card fade-up fade-up-2">
+          <div class="blog-date">Dec 20, 2025</div>
+          <span class="blog-tag">Development</span>
+          <h3>Building for Performance in 2026</h3>
+          <p>Core Web Vitals, edge computing, and the strategies we use to deliver blazing-fast digital experiences.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+        <div class="blog-card fade-up fade-up-3">
+          <div class="blog-date">Dec 5, 2025</div>
+          <span class="blog-tag">Strategy</span>
+          <h3>How to Brief a Creative Agency</h3>
+          <p>Getting the most out of your creative partnership starts with a great brief. Here's our template and tips.</p>
+          <a href="#" class="read">Read more →</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street, San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

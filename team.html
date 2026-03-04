@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .team-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      text-align: center;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .team-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .avatar {
+      width: 80px; height: 80px;
+      background: var(--bg3);
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--card-border);
+      font-size: 2rem;
+    }
+    .team-card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; margin-bottom: 4px; }
+    .team-card .role { color: var(--accent); font-size: 0.85rem; margin-bottom: 12px; font-weight: 500; }
+    .team-card p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.65; }
+    .join-cta {
+      margin: 64px 0 0;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 56px 40px;
+      text-align: center;
+    }
+    .join-cta h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 800; margin-bottom: 12px; letter-spacing:-0.02em; }
+    .join-cta p { color: var(--text-muted); margin-bottom: 28px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html" class="active">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="section" style="padding-bottom:40px;">
+      <h1 class="section-title fade-up fade-up-1">Our Team</h1>
+      <p class="section-subtitle fade-up fade-up-2">Meet the talented people behind Artisan Studio.</p>
+
+      <div class="grid-3">
+        <div class="team-card fade-up fade-up-2">
+          <div class="avatar">👩</div>
+          <h3>Sarah Chen</h3>
+          <div class="role">Creative Director</div>
+          <p>15 years of design leadership across fashion, tech, and hospitality.</p>
+        </div>
+        <div class="team-card fade-up fade-up-3">
+          <div class="avatar">👨</div>
+          <h3>Marcus Rivera</h3>
+          <div class="role">Lead Developer</div>
+          <p>Full-stack engineer passionate about performance and clean code.</p>
+        </div>
+        <div class="team-card fade-up fade-up-4">
+          <div class="avatar">👩</div>
+          <h3>Aiko Tanaka</h3>
+          <div class="role">UX Researcher</div>
+          <p>Data-driven designer who puts users at the heart of every decision.</p>
+        </div>
+        <div class="team-card fade-up fade-up-2">
+          <div class="avatar">👨</div>
+          <h3>James Okafor</h3>
+          <div class="role">Project Manager</div>
+          <p>Keeps complex projects on track with clarity and composure.</p>
+        </div>
+        <div class="team-card fade-up fade-up-3">
+          <div class="avatar">👩</div>
+          <h3>Lena Müller</h3>
+          <div class="role">Visual Designer</div>
+          <p>Creates stunning visuals that tell compelling brand stories.</p>
+        </div>
+        <div class="team-card fade-up fade-up-4">
+          <div class="avatar">👨</div>
+          <h3>Dev Patel</h3>
+          <div class="role">Backend Engineer</div>
+          <p>Builds robust, scalable systems that power our digital products.</p>
+        </div>
+      </div>
+
+      <div class="join-cta fade-up fade-up-2">
+        <h2>Want to join us?</h2>
+        <p>We're always looking for talented people who share our passion for craft.</p>
+        <a href="contact.html" class="btn btn-primary">Get in Touch →</a>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street, San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

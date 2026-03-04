@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Artisan Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .about-hero { padding: 80px 40px 48px; max-width: 1280px; margin: 0 auto; }
+    .about-hero h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; letter-spacing: -0.04em; margin-bottom: 12px; }
+    .about-hero p { color: var(--text-muted); font-size: 1.05rem; max-width: 600px; }
+
+    .about-body { padding: 0 40px 80px; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+    .about-story h2 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; }
+    .about-story p { color: var(--text-muted); line-height: 1.8; margin-bottom: 16px; font-size: 0.95rem; }
+
+    .numbers-card { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 40px; }
+    .numbers-card h2 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin-bottom: 32px; }
+    .numbers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .num-item {}
+    .num-val { font-family: var(--font-display); font-size: 2.6rem; font-weight: 800; color: var(--accent); letter-spacing: -0.04em; }
+    .num-label { color: var(--text-muted); font-size: 0.85rem; margin-top: 4px; }
+
+    .values-section { padding: 0 40px 80px; max-width: 1280px; margin: 0 auto; }
+    .values-section h2 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 32px; }
+
+    @media(max-width:700px) {
+      .about-body { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Artisan</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-toggle"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="page-wrapper">
+    <div class="about-hero fade-up fade-up-1">
+      <h1>About Us</h1>
+      <p>We're a team of passionate creators who believe great design can change the world.</p>
+    </div>
+
+    <div class="about-body">
+      <div class="about-story fade-up fade-up-2">
+        <h2>Our Story</h2>
+        <p>Founded in 2020, Artisan Studio started with a simple mission: build digital products that people genuinely enjoy using. Over the years, we've grown from a small team of three into a full-service creative agency working with clients worldwide.</p>
+        <p>We believe that great design isn't just about aesthetics — it's about solving problems, telling stories, and creating meaningful connections between brands and their audiences.</p>
+        <p>Our multidisciplinary team brings together expertise in strategy, design, development, and analytics to deliver holistic digital solutions that drive real results.</p>
+      </div>
+
+      <div class="numbers-card fade-up fade-up-3">
+        <h2>By the Numbers</h2>
+        <div class="numbers-grid">
+          <div class="num-item"><div class="num-val">150+</div><div class="num-label">Projects</div></div>
+          <div class="num-item"><div class="num-val">50+</div><div class="num-label">Clients</div></div>
+          <div class="num-item"><div class="num-val">12</div><div class="num-label">Team Members</div></div>
+          <div class="num-item"><div class="num-val">5</div><div class="num-label">Years</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="values-section">
+      <h2>Our Values</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div style="color:var(--accent);font-size:1.4rem;margin-bottom:12px;">✦</div>
+          <h3 style="font-family:var(--font-display);font-weight:700;margin-bottom:10px;">Craft First</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.65;">Every pixel, every line of code, every word is considered. We don't cut corners.</p>
+        </div>
+        <div class="card">
+          <div style="color:var(--accent);font-size:1.4rem;margin-bottom:12px;">◈</div>
+          <h3 style="font-family:var(--font-display);font-weight:700;margin-bottom:10px;">Human-Centered</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.65;">We design for real people. Empathy is at the heart of every decision we make.</p>
+        </div>
+        <div class="card">
+          <div style="color:var(--accent);font-size:1.4rem;margin-bottom:12px;">⟡</div>
+          <h3 style="font-family:var(--font-display);font-weight:700;margin-bottom:10px;">Transparent</h3>
+          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.65;">Open communication, honest timelines, and no surprises. Trust is everything.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="index.html">Artisan</a>
+          <p>Crafting digital experiences with warmth and precision.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <p><a href="mailto:hello@artisan.studio">hello@artisan.studio</a></p>
+          <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+          <p style="color:var(--text-muted)">123 Design Street<br>San Francisco, CA 94105</p>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 Artisan Studio. All rights reserved.</div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
